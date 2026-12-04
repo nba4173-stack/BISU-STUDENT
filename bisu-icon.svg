@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="22" fill="#0F296B"/>
+  <circle cx="50" cy="50" r="42" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M50 18L76 29V52C76 68.5 64.8 79.5 50 85C35.2 79.5 24 68.5 24 52V29L50 18Z" fill="#1E3A8A" stroke="#F59E0B" stroke-width="2.5"/>
+  <path d="M50 25C53 30 55 33 53 37C51.5 39.5 48.5 39.5 47 37C45 33 47 30 50 25Z" fill="#F59E0B"/>
+  <rect x="48.5" y="38" width="3" height="10" rx="1" fill="#FDE68A"/>
+  <path d="M33 54C39 51 45 52 50 55C55 52 61 51 67 54V67C61 64 55 65 50 68C45 65 39 64 33 67V54Z" fill="#FFFFFF"/>
+  <line x1="50" y1="55" x2="50" y2="68" stroke="#0F296B" stroke-width="1.5"/>
+  <text x="50" y="77" text-anchor="middle" fill="#FDE68A" font-size="8" font-weight="bold" font-family="sans-serif" letter-spacing="1">BISU</text>
+</svg>

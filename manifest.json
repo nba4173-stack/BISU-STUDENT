@@ -1,0 +1,16 @@
+{
+  "name": "BISU SyncHub",
+  "short_name": "BISU Sync",
+  "description": "Bohol Island State University Student Schedule, To-Do Widget, CHED & ISMIS Portal Hub",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F296B",
+  "icons": [
+    {
+      "src": "./bisu-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
